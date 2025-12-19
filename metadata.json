@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Sheets Copilot",
+  "description": "An AI-powered spreadsheet assistant that allows you to read, analyze, and edit Google Sheets using natural language prompts powered by Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
